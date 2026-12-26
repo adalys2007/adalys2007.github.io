@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jouer à Volt Strike</title>
+  <meta name="description" content="Crée un salon ou rejoins tes amis dans Volt Strike, un jeu de tir 3D pour 2 à 6 joueurs.">
+  <meta name="theme-color" content="#101521">
+  <link rel="canonical" href="https://volt-strike-atlas.localsorbet2048.chatgpt.site/">
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #101521; color: white; font: 1rem system-ui, sans-serif; text-align: center }
+    h1 { margin: 0 0 1em; text-transform: uppercase; font-style: italic; font-weight: 900; letter-spacing: -.04em }
+    a { padding: .8rem 1.2rem; font-weight: 700; color: #101521; background: #c4ff49; text-decoration: none }
+  </style>
+  <noscript><meta http-equiv="refresh" content="0;url=https://volt-strike-atlas.localsorbet2048.chatgpt.site/"></noscript>
+</head>
+<body>
+  <main>
+    <h1>Volt Strike</h1>
+    <a id="play" href="https://volt-strike-atlas.localsorbet2048.chatgpt.site/">Ouvrir le jeu</a>
+  </main>
+  <script>
+    const play = document.getElementById('play');
+    if (/^#[a-z0-9]{6}$/i.test(location.hash)) play.hash = location.hash;
+    location.replace(play.href);
+  </script>
+</body>
+</html>
